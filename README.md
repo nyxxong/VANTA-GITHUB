@@ -13,8 +13,8 @@ There are 2 Kits On The server for the stash
 3. Get Zio on their Discord: https://discord.gg/tJTeTU23Cd and put in your modsfolder (if its not in there yet)
 
 # Config Zio
-1. Download go into "CPVP.json" and download it
-2. Got into your modrinth folder,
+1. Go into "CPVP.json" and download it
+2. Go into your modrinth folder,
 Get on the tab "zio",   (If it doesnt show up, launch your game first and join any world or server, then close game)
 Open presets and then modules (How it should look like: "zio > presets > modules")
 Then simply drag the CPVP.json file into modules
