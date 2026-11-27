@@ -1,4 +1,5 @@
 # HaZeyNetwork-Stash-v2
+I LOST THE KITS I WILL HAVE TO REMAKE THEM !
 There are 2 Kits On The server for the stash
 1. Get The Litematica File
 2. Put in your folder
