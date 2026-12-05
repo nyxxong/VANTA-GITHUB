@@ -1,4 +1,4 @@
-# HaZeyNetwork Stash v2
+# VANTA README
 
 ⚔️ HaZeyNetwork CPvP Stash Kits, Litematica Schematics, Modpack & Zio Configuration
 
