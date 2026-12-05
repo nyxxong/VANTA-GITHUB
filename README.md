@@ -18,7 +18,7 @@ Follow these steps to build the stash:
 
 1. Download the **Litematica schematic**.
 2. Place the downloaded file in your Litematica schematics folder.
-3. Get both kits from **nyxxwtd on Discord**.
+3. Get both kits from **unity_nyxx on Discord**.
 4. Load the schematic in-game.
 5. Build the stash!
 
@@ -73,7 +73,7 @@ Your CPVP configuration should now be loaded.
 
 Need the two stash kits?
 
-Contact **nyxxwtd** on Discord.
+Contact **unity_nyxx** on Discord.
 
 **Zio Discord:** [https://discord.gg/tJTeTU23Cd](https://discord.gg/tJTeTU23Cd)
 
