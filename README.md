@@ -1,6 +1,6 @@
 # HaZeyNetwork Stash v2
 
-\<p align="center">   \<strong>⚔️ HaZeyNetwork CPvP Stash\</strong>   \<br>   Kits, Litematica Schematics, Modpack & Zio Configuration \</p>
+⚔️ HaZeyNetwork CPvP Stash Kits, Litematica Schematics, Modpack & Zio Configuration
 
 ---
 
@@ -64,10 +64,8 @@ Download the `CPVP.json` configuration file.
 6. Select **CPVP**.
 7. Click **Load**.
 
-\<blockquote>
-&#x20; \<strong>✅ Done!\</strong>
-&#x20; Your CPVP configuration should now be loaded.
-\</blockquote>
+✅ Done!\</strong>
+Your CPVP configuration should now be loaded.
 
 ---
 
