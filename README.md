@@ -7,8 +7,6 @@
 ## ⚠️ Important Notice
 
 > **The kits have been lost and need to be recreated!**
->
-> There are currently two kits available on the server for the stash.
 
 ---
 
