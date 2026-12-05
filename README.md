@@ -64,7 +64,7 @@ Download the `CPVP.json` configuration file.
 6. Select **CPVP**.
 7. Click **Load**.
 
-✅ Done!\</strong>
+✅ Done!
 Your CPVP configuration should now be loaded.
 
 ---
@@ -76,9 +76,3 @@ Need the two stash kits?
 Contact **unity_nyxx** on Discord.
 
 **Zio Discord:** [https://discord.gg/tJTeTU23Cd](https://discord.gg/tJTeTU23Cd)
-
----
-
-\<p align="center">
-&#x20; \<sub>HaZeyNetwork Stash v2 · Minecraft CPvP\</sub>
-\</p>
