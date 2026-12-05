@@ -1,24 +1,86 @@
-# HaZeyNetwork-Stash-v2
-I LOST THE KITS I WILL HAVE TO REMAKE THEM !
-There are 2 Kits On The server for the stash
-1. Get The Litematica File
-2. Put in your folder
-3. Get both kits (Dm nyxxwtd on discord for both kits)
-4. Load It Up and Build it !
+# HaZeyNetwork Stash v2
 
-# Modpack
-1. Get The Modrinth Modpack
-2. Install it on Modrinth
-3. Get Zio on their Discord: https://discord.gg/tJTeTU23Cd and put in your modsfolder (if its not in there yet)
+\<p align="center">   \<strong>⚔️ HaZeyNetwork CPvP Stash\</strong>   \<br>   Kits, Litematica Schematics, Modpack & Zio Configuration \</p>
 
-# Config Zio
-1. Go into "CPVP.json" and download it
-2. Go into your modrinth folder,
-Get on the tab "zio",   (If it doesnt show up, launch your game first and join any world or server, then close game)
-Open presets and then modules (How it should look like: "zio > presets > modules")
-Then simply drag the CPVP.json file into modules
-3. Launch your game, go into a world and press right shift,
-look for "Settings" at the client tab (Ingame) and press
-rightclick
-4. Press leftclick on Presets
-5. Click on "CPVP" and then on "Load"
+---
+
+## ⚠️ Important Notice
+
+> **The kits have been lost and need to be recreated!**
+>
+> There are currently two kits available on the server for the stash.
+
+---
+
+## 📦 Stash Setup
+
+Follow these steps to build the stash:
+
+1. Download the **Litematica schematic**.
+2. Place the downloaded file in your Litematica schematics folder.
+3. Get both kits from **nyxxwtd on Discord**.
+4. Load the schematic in-game.
+5. Build the stash!
+
+---
+
+## 🧩 Modpack Installation
+
+1. Download the **Modrinth Modpack**.
+2. Install the modpack using the Modrinth App.
+3. Join the [Zio Discord Server](https://discord.gg/tJTeTU23Cd).
+4. Download Zio from their Discord.
+5. Place the Zio mod into your Minecraft `mods` folder (if it isn't already installed).
+
+---
+
+## ⚙️ Zio Configuration
+
+### 1. Download the Configuration
+
+Download the `CPVP.json` configuration file.
+
+### 2. Install the Preset
+
+1. Open your Modrinth instance folder.
+
+2. Find the `zio` folder.
+
+   - **Can't find it?** Launch Minecraft, join any world or server, then close the game.
+
+3. Navigate to:
+
+   `zio > presets > modules`
+
+4. Drag `CPVP.json` into the `modules` folder.
+
+### 3. Load the Configuration In-Game
+
+1. Launch Minecraft and join a world or server.
+2. Press **Right Shift** to open the client menu.
+3. Navigate to the **Client** tab.
+4. Find **Settings** and right-click it.
+5. Left-click **Presets**.
+6. Select **CPVP**.
+7. Click **Load**.
+
+\<blockquote>
+&#x20; \<strong>✅ Done!\</strong>
+&#x20; Your CPVP configuration should now be loaded.
+\</blockquote>
+
+---
+
+## 💬 Contact
+
+Need the two stash kits?
+
+Contact **nyxxwtd** on Discord.
+
+**Zio Discord:** [https://discord.gg/tJTeTU23Cd](https://discord.gg/tJTeTU23Cd)
+
+---
+
+\<p align="center">
+&#x20; \<sub>HaZeyNetwork Stash v2 · Minecraft CPvP\</sub>
+\</p>
